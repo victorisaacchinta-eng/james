@@ -7,7 +7,7 @@
   <a href="https://www.python.org/downloads/release/python-3110/"><img alt="Python 3.11" src="https://img.shields.io/badge/python-3.11-35E0D0?style=flat-square&labelColor=0D1417&logo=python&logoColor=EAF4F4"></a>
   <a href="https://ollama.com/library/qwen3-vl"><img alt="Local model" src="https://img.shields.io/badge/model-qwen3--vl%3A4b%20via%20Ollama-35E0D0?style=flat-square&labelColor=0D1417"></a>
   <a href="agents"><img alt="Cloud off" src="https://img.shields.io/badge/cloud-off-4CC38A?style=flat-square&labelColor=0D1417"></a>
-  <a href="tests"><img alt="607 tests passing" src="https://img.shields.io/badge/tests-607%20passing-4CC38A?style=flat-square&labelColor=0D1417"></a>
+  <a href="tests"><img alt="671 tests passing" src="https://img.shields.io/badge/tests-671%20passing-4CC38A?style=flat-square&labelColor=0D1417"></a>
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-F2B544?style=flat-square&labelColor=0D1417"></a>
   <a href="https://jamesagent.vercel.app/"><img alt="Website" src="https://img.shields.io/badge/website-jamesagent.vercel.app-35E0D0?style=flat-square&labelColor=0D1417"></a>
 </p>
@@ -187,8 +187,10 @@ bash setup.sh
 ```
 
 `setup.sh` makes a virtual environment, installs everything, downloads the speech model and runs the tests. It ends
-with `580 passed` (the `tests/` folder), `PACK CHECK: PASS` and `RESULT: PASS`. The full suite,
-`python -m pytest -q`, also runs `lab/tests` (607 passed on macOS with the neural voice files installed, Python 3.11).
+with `644 passed, 1 skipped, 1 xfailed` (the `tests/` folder), `PACK CHECK: PASS` and `RESULT: PASS`. The skip is
+the neural voice test, which runs once the voice files below are installed; the xfail is a known open WARDEN case
+(a NaN reading). The full suite, `python -m pytest -q`, also runs `lab/tests`, which needs `fastapi` (see
+`lab/README.md`): 671 passed, 1 skipped, 1 xfailed on Python 3.11.
 
 If [Ollama](https://ollama.com) is installed, setup also pulls `qwen3-vl:4b` and `nomic-embed-text`. Without Ollama,
 JAMES still runs with keyword rules and BM25 search, and says so on screen.
