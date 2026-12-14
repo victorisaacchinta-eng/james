@@ -33,11 +33,6 @@ finds the right procedure in the manual, checks the machine's sensor log and pas
 fix one step at a time. Every step needs a physical pinch to confirm, and a rule engine with no AI in it refuses
 any step that is unsafe. Everything runs on the laptop: local model, local search, local memory.
 
-JAMES is two apps on one core. **The everyday assistant** (`python james.py`) controls your Mac hands-free: open
-your palm for a launcher, point at an app and pinch to open it, make a V sign and say what you want, or hold an
-object up and a local vision model names it. **The maintenance copilot** (`python app.py`) is the industrial build
-described below. Both use the same hands, voice and safety core.
-
 > [!NOTE]
 > This is a demo build. It ships with **sample data** and **demo safety rules** (PUMP-UTIL v0.1). They are not
 > approved for any real plant, and nothing here is certified for safety use.
