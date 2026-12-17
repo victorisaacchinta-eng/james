@@ -65,7 +65,9 @@ Keep your hand inside the camera view, about 30 to 60 cm away, palm facing the c
 | **R** | Start a new job. |
 | **Y / N** | Answer FOREMAN's question (pinch also means yes). |
 | **O** | Sensor log on/off (demo): with it off, FOREMAN has to ask you instead. |
-| **X** | ATLAS on/off: the exploded view of the targeted machine. While it is open, C, T, L, Z, P, Y and N do nothing. |
+| **X** | ATLAS on/off: the exploded view of the targeted machine. While it is open, C, T, L, Z, P, Y, N, V and 1 do nothing. |
+| **F** | Telemetry card on/off: measured FPS, frame times, CPU and peak memory. |
+| **H** | Key hints strip at the bottom on/off. |
 | **Q** | Quit. |
 
 ## One full run (90 seconds)
