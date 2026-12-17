@@ -225,7 +225,7 @@ Without these files JAMES speaks with the macOS `say` voice.
 <br>
 
 - `export JAMES_GOOGLE_ACCOUNT=you@example.com` makes the Gmail, Drive and Calendar launcher links open that account.
-- `config.py`: `PINCH_RATIO` (raise it if gloves make pinching hard), `POINT_STABLE_FRAMES`, `CAMERA_INDEX`, `WHISPER_MODEL`.
+- `config.py`: `PINCH_RATIO` (raise it if gloves make pinching hard), `POINT_STABLE_MS` (how long the finger stays on a tag, in ms), `CAMERA_INDEX`, `WHISPER_MODEL`.
 - `JAMES_PACK=<pack-id>` picks a different industry pack (default `pharma-utility`).
 
 </details>
